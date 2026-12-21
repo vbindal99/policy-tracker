@@ -1,0 +1,129 @@
+{
+  "siteTitle": "Women’s Rights Policy Tracker: U.S. and International",
+  "siteSubtitle": "This site tracks how women's rights are written into law, both in the United States and internationally. Every entry is dated, sourced to primary documents such as statutes, court rulings, and treaty text, and then stamped with the date it was last verified.",
+  "globalLastVerified": "12/18/2026",
+  "domestic": {
+    "cadence": "Updated weekly",
+    "stateOfPlayDate": "12/18/2026",
+    "stateOfPlay": "Across the entirety of the United States, abortion access continues to remain divided. Currently, 13 states enforce majority abortion bans, 28 states enforce gestational duration limits, and 9 states along with the District of Columbia impose no gestational limit at all. Active litigation stays reshaping enforcement at the state level.",
+    "summaryCounts": {
+      "totalBans": 13,
+      "gestationalLimits": 28,
+      "noGestationalLimit": "9 + D.C."
+    },
+    "entries": [
+      {
+        "id": "wy-hb126-blocked",
+        "date": "04/24/2026",
+        "jurisdiction": "Wyoming",
+        "headline": "District court temporarily blocks the heartbeat provisions of Wyoming House Bill 126",
+        "status": "Blocked",
+        "whatChanged": "A Natrona County District Court judge issued a temporary restraining order halting the enforcement of HB 126’s fetal heartbeat ban while legal challenges proceed, triggering the law’s fallback article.",
+        "whatItDoes": "The ruling prevents the state from enforcing the heartbeat check requirement, the ban on abortions after a detectable heartbeat, and the associated felony and license-revocation penalties. With the heartbeat provisions blocked, the act’s pre-Dobbs fallback regulations will instead govern abortion care in Wyoming, prohibiting post-viability abortions (except for medical emergencies), barring non-physicians from performing abortions, and requiring that patients be offered the chance to view an ultrasound and/or hear an audible heartbeat.",
+        "whoItAffectsIntro": "Pregnant women in Wyoming (including minors), parents or guardians, and health care providers.",
+        "whoItAffects": [
+          {
+            "group": "Pregnant women (and minors)",
+            "detail": "They are not subject to the heartbeat ban while the injunction remains in place, but instead face the fallback article’s post-viability limits and must be offered the opportunity to view an ultrasound and hear a heartbeat."
+          },
+          {
+            "group": "Minors’ parents or guardians",
+            "detail": "Under the active fallback rules, at least one parent or guardian must receive written notice at least 48 hours in advance and give written consent for an abortion, unless a court grants a bypass, there is a medical emergency, or a statutory exemption applies."
+          },
+          {
+            "group": "Doctors, nurses, pharmacists, and physician assistants",
+            "detail": "They are not required to follow the heartbeat-check mandate or abide by its mandatory license-revocation penalty while the act is blocked. However, non-physicians face felony penalties for performing abortions, and providers are still obliged to follow the minor-consent rules."
+          }
+        ],
+        "sources": [
+          { "label": "Court order (Natrona County District Court)", "url": "#" },
+          { "label": "Enrolled bill (Wyoming HB 126)", "url": "#" }
+        ],
+        "lastVerified": "12/18/2026"
+      },
+      {
+        "id": "wy-hb126-enacted",
+        "date": "03/09/2026",
+        "jurisdiction": "Wyoming",
+        "headline": "Wyoming enacts House Bill 126 to prohibit most abortions after a fetal heartbeat is detected",
+        "status": "Enacted",
+        "whatChanged": "Following State v. Johnson, the act creates new heartbeat-restriction statutes and amends licensing laws for nursing, pharmacy, and physician assistants. Additionally, it creates a fallback article intended to restore the abortion regulations that existed pre-Dobbs, as well as a corresponding juvenile court jurisdiction.",
+        "whatItDoes": "With exceptions for medical emergencies, the act requires providers to check for a detectable fetal heartbeat, and prohibits performing or attempting to terminate a pregnancy if the check is not completed or a heartbeat is found. Intentional violations are punishable by up to five years in prison, a $10,000 fine, or both, along with mandatory revocation of the provider’s professional license. If the heartbeat ban is blocked, a fallback article will fall into effect, prohibiting post-viability abortions, penalizing non-physicians who perform abortions with up to 14 years in prison, and requiring that patients be given the opportunity to hear an audible heartbeat.",
+        "whoItAffectsIntro": "The act most directly affects pregnant women in Wyoming (including minors), parents or guardians, and health care providers.",
+        "whoItAffects": [
+          {
+            "group": "Pregnant women (and minors)",
+            "detail": "They will generally be prohibited from getting an abortion once a fetal heartbeat is detected, except in cases of a medical emergency. Under the backup rules, they face post-viability limits and must be offered the chance to view an ultrasound and hear a heartbeat."
+          },
+          {
+            "group": "Minors’ parents or guardians",
+            "detail": "Under the backup rules, at least one parent or guardian must get written notice at least 48 hours ahead and give written consent for an abortion, unless a court grants a bypass or there is a medical emergency."
+          },
+          {
+            "group": "Doctors, nurses, pharmacists, and physician assistants",
+            "detail": "They must run a heartbeat check prior to an abortion, and cannot proceed if one is detected or skipped, as knowingly violating this is a felony with a mandatory license revocation. Under the fallback rules, non-doctors face felony penalties for performing abortions, and other penalties for violating minor-consent rules."
+          }
+        ],
+        "sources": [
+          { "label": "Enrolled bill/act (Wyoming HB 126)", "url": "#" }
+        ],
+        "lastVerified": "12/18/2026"
+      }
+    ],
+    "states": [
+      { "state": "Alabama", "category": "Total Ban", "statusDetail": "Total ban enforced; limited life/health exception", "effectiveDate": "06/24/2022", "sourceLabel": "Ala. Code § 26-23H-4", "sourceUrl": "https://law.justia.com/codes/alabama/title-26/chapter-23h/" },
+      { "state": "Alaska", "category": "No Gestational Limit", "statusDetail": "Protected under state constitution privacy clause", "effectiveDate": "11/21/1997", "sourceLabel": "Valley Hosp. Ass'n v. Mat-Su", "sourceUrl": "https://law.justia.com/cases/alaska/supreme-court/1997/s-7417-1.html" },
+      { "state": "Arizona", "category": "Gestational Limit", "statusDetail": "Prohibited after 15 weeks; post-2024 constitutional amendment litigation", "effectiveDate": "09/24/2022", "sourceLabel": "Ariz. Rev. Stat. § 36-2322", "sourceUrl": "https://www.azleg.gov/ars/36/02322.htm" },
+      { "state": "Arkansas", "category": "Total Ban", "statusDetail": "Total ban enforced; exception only to save pregnant person's life", "effectiveDate": "06/24/2022", "sourceLabel": "Ark. Code Ann. § 5-61-304", "sourceUrl": "https://law.justia.com/codes/arkansas/title-5/subtitle-6/chapter-61/subchapter-3/section-5-61-304/" },
+      { "state": "California", "category": "No Gestational Limit", "statusDetail": "Protected up to viability; state constitutional protection", "effectiveDate": "01/01/2023", "sourceLabel": "Cal. Const. art. I, § 1.1", "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SECTION%201.&article=I" },
+      { "state": "Colorado", "category": "No Gestational Limit", "statusDetail": "No gestational duration limit; statutory and constitutional protection", "effectiveDate": "04/04/2022", "sourceLabel": "Colo. Rev. Stat. § 25-6-403", "sourceUrl": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-25.pdf" },
+      { "state": "Connecticut", "category": "Gestational Limit", "statusDetail": "Permitted up to fetal viability", "effectiveDate": "05/01/1990", "sourceLabel": "Conn. Gen. Stat. § 19a-602", "sourceUrl": "https://www.cga.ct.gov/2023/pub/chap_368y.htm" },
+      { "state": "Delaware", "category": "Gestational Limit", "statusDetail": "Permitted prior to fetal viability", "effectiveDate": "06/08/2017", "sourceLabel": "Del. Code tit. 24, § 1790", "sourceUrl": "https://delcode.delaware.gov/title24/c017/sc09/index.html" },
+      { "state": "District of Columbia", "category": "No Gestational Limit", "statusDetail": "No gestational duration limit in local statute", "effectiveDate": "04/29/2004", "sourceLabel": "D.C. Code § 2-1401.06", "sourceUrl": "https://code.dccouncil.gov/us/dc/council/laws/24-254" },
+      { "state": "Florida", "category": "Gestational Limit", "statusDetail": "Prohibited after 6 weeks LMP; narrow exceptions", "effectiveDate": "05/01/2024", "sourceLabel": "Fla. Stat. § 390.0111", "sourceUrl": "https://www.flsenate.gov/Laws/statutes/2024/390.0111" },
+      { "state": "Georgia", "category": "Gestational Limit", "statusDetail": "Prohibited after detectable cardiac activity (~6 weeks)", "effectiveDate": "07/20/2022", "sourceLabel": "Ga. Code Ann. § 16-12-141", "sourceUrl": "https://www.legis.ga.gov/api/legislation/document/20112012/125341" },
+      { "state": "Hawaii", "category": "Gestational Limit", "statusDetail": "Permitted prior to fetal viability", "effectiveDate": "03/11/1970", "sourceLabel": "Haw. Rev. Stat. § 453-16", "sourceUrl": "https://data.capitol.hawaii.gov/sessions/session2024/bills/SB1526_.HTM" },
+      { "state": "Idaho", "category": "Total Ban", "statusDetail": "Total ban enforced; narrow life-saving exception", "effectiveDate": "08/25/2022", "sourceLabel": "Idaho Code § 18-622", "sourceUrl": "https://legislature.idaho.gov/statutesrules/idstat/title18/t18ch6/sect18-622/" },
+      { "state": "Illinois", "category": "Gestational Limit", "statusDetail": "Permitted prior to fetal viability", "effectiveDate": "06/12/2019", "sourceLabel": "775 ILCS 55/1-15", "sourceUrl": "https://www.ilga.gov/legislation/ILCS/details?MajorTopic=RIGHTS%20AND%20REMEDIES&Chapter=HUMAN%20RIGHTS&ActName=Reproductive%20Health%20Act.&ActID=3987&ChapterID=64&ChapAct=775+ILCS+55%2F&SeqStart=100000&SeqEnd=1100000" },
+      { "state": "Indiana", "category": "Total Ban", "statusDetail": "Total ban enforced; narrow health, life, and rape/incest exceptions", "effectiveDate": "08/21/2023", "sourceLabel": "Ind. Code § 16-34-2-1", "sourceUrl": "https://iga.in.gov/ic/2026/Title_16/Article_34/Chapter_2.pdf" },
+      { "state": "Iowa", "category": "Gestational Limit", "statusDetail": "Prohibited after detectable cardiac activity (~6 weeks)", "effectiveDate": "07/29/2024", "sourceLabel": "Iowa Code § 146E.2", "sourceUrl": "https://www.legis.iowa.gov/docs/code/2026/146E.html" },
+      { "state": "Kansas", "category": "Gestational Limit", "statusDetail": "Prohibited at 22 weeks LMP; state constitutional protection", "effectiveDate": "07/01/2011", "sourceLabel": "Kan. Stat. Ann. § 65-6724", "sourceUrl": "https://ksrevisor.gov/statutes/chapters/ch65/065_067_0024.html" },
+      { "state": "Kentucky", "category": "Total Ban", "statusDetail": "Total ban enforced; life-saving exception only", "effectiveDate": "06/24/2022", "sourceLabel": "Ky. Rev. Stat. § 311.772", "sourceUrl": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56020" },
+      { "state": "Louisiana", "category": "Total Ban", "statusDetail": "Total ban enforced; narrow life/medical futility exceptions", "effectiveDate": "06/24/2022", "sourceLabel": "La. Stat. Ann. § 40:1061", "sourceUrl": "https://legis.la.gov/legis/Law.aspx?d=1147543" },
+      { "state": "Maine", "category": "Gestational Limit", "statusDetail": "Permitted prior to viability; post-viability if deemed necessary by physician", "effectiveDate": "10/25/2023", "sourceLabel": "Me. Rev. Stat. tit. 22, § 1598", "sourceUrl": "https://legislature.maine.gov/statutes/22/title22sec1598.html" },
+      { "state": "Maryland", "category": "No Gestational Limit", "statusDetail": "Permitted prior to viability and for broader health/fetal indications; constitutional amendment", "effectiveDate": "12/05/2024", "sourceLabel": "Md. Code, Health-Gen. § 20-209", "sourceUrl": "https://mgaleg.maryland.gov/mgawebsite/laws/StatuteText?article=ghg&section=20-209&enactments=False&archived=False" },
+      { "state": "Massachusetts", "category": "Gestational Limit", "statusDetail": "Permitted up to 24 weeks; broader exceptions thereafter", "effectiveDate": "12/29/2020", "sourceLabel": "Mass. Gen. Laws ch. 112, § 12L", "sourceUrl": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter112/Section12L" },
+      { "state": "Michigan", "category": "No Gestational Limit", "statusDetail": "State constitutional right to reproductive freedom", "effectiveDate": "12/24/2022", "sourceLabel": "Mich. Const. art. I, § 28", "sourceUrl": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-I-28" },
+      { "state": "Minnesota", "category": "No Gestational Limit", "statusDetail": "No gestational duration limit in statute; constitutional right", "effectiveDate": "01/31/2023", "sourceLabel": "Minn. Stat. § 145.409", "sourceUrl": "https://www.revisor.mn.gov/statutes/cite/145.409" },
+      { "state": "Mississippi", "category": "Total Ban", "statusDetail": "Total ban enforced; life and rape exceptions", "effectiveDate": "07/07/2022", "sourceLabel": "Miss. Code Ann. § 41-41-45", "sourceUrl": "https://law.justia.com/codes/mississippi/title-41/chapter-41/performance-of-abortion-consent/section-41-41-45/" },
+      { "state": "Missouri", "category": "Gestational Limit", "statusDetail": "Constitutional amendment passed; statutory restrictions under litigation", "effectiveDate": "12/05/2024", "sourceLabel": "Mo. Const. art. I, § 36", "sourceUrl": "https://revisor.mo.gov/main/OneSection.aspx?constit=y&section=I%20%2036" },
+      { "state": "Montana", "category": "Gestational Limit", "statusDetail": "Permitted prior to viability; constitutional privacy protection", "effectiveDate": "12/28/1999", "sourceLabel": "Armstrong v. State", "sourceUrl": "https://scholar.google.com/scholar_case?case=2559844693988345859&q=ARMSTRONG+v.+STATE+montana&hl=en&as_sdt=2006" },
+      { "state": "Nebraska", "category": "Gestational Limit", "statusDetail": "Prohibited at 12 weeks gestational age", "effectiveDate": "05/23/2023", "sourceLabel": "Neb. Rev. Stat. § 71-6915", "sourceUrl": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-6915" },
+      { "state": "Nevada", "category": "Gestational Limit", "statusDetail": "Permitted up to 24 weeks", "effectiveDate": "11/06/1990", "sourceLabel": "Nev. Rev. Stat. § 442.250", "sourceUrl": "https://www.leg.state.nv.us/nrs/nrs-442.html#NRS442Sec250" },
+      { "state": "New Hampshire", "category": "Gestational Limit", "statusDetail": "Prohibited at 24 weeks", "effectiveDate": "01/01/2022", "sourceLabel": "N.H. Rev. Stat. Ann. § 329:44", "sourceUrl": "https://gc.nh.gov/rsa/html/XXX/329/329-44.htm" },
+      { "state": "New Jersey", "category": "No Gestational Limit", "statusDetail": "No gestational duration limit; statutory fundamental right", "effectiveDate": "01/13/2022", "sourceLabel": "N.J. Stat. Ann. § 10:7-2", "sourceUrl": "https://pub.njleg.state.nj.us/Bills/2020/AL21/375_.PDF" },
+      { "state": "New Mexico", "category": "No Gestational Limit", "statusDetail": "No gestational duration limit in statute", "effectiveDate": "02/26/2021", "sourceLabel": "N.M. Stat. Ann. § 24-14-18", "sourceUrl": "https://law.justia.com/codes/new-mexico/chapter-24/article-14/section-24-14-18/" },
+      { "state": "New York", "category": "Gestational Limit", "statusDetail": "Permitted up to 24 weeks or if fetus is not viable/patient health at risk", "effectiveDate": "01/22/2019", "sourceLabel": "N.Y. Pub. Health Law § 2599-bb", "sourceUrl": "https://www.nysenate.gov/legislation/laws/PBH/2599-BB" },
+      { "state": "North Carolina", "category": "Gestational Limit", "statusDetail": "Prohibited after 12 weeks; limited exceptions through 20-24 weeks", "effectiveDate": "07/01/2023", "sourceLabel": "N.C. Gen. Stat. § 90-21.81B", "sourceUrl": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-21.81B.html" },
+      { "state": "North Dakota", "category": "Total Ban", "statusDetail": "Total ban enforced; life/serious health and early rape/incest exceptions", "effectiveDate": "04/24/2023", "sourceLabel": "N.D. Cent. Code § 12.1-19.1-02", "sourceUrl": "https://ndlegis.gov/cencode/t12-1c19-1.pdf" },
+      { "state": "Ohio", "category": "Gestational Limit", "statusDetail": "Permitted prior to viability under state constitutional amendment", "effectiveDate": "12/07/2023", "sourceLabel": "Ohio Const. art. I, § 22", "sourceUrl": "https://codes.ohio.gov/ohio-constitution/section-1.22" },
+      { "state": "Oklahoma", "category": "Total Ban", "statusDetail": "Total ban enforced; life-saving exception only", "effectiveDate": "05/25/2022", "sourceLabel": "Okla. Stat. tit. 63, § 1-731.4", "sourceUrl": "https://oksenate.gov/sites/default/files/2019-12/os63.pdf" },
+      { "state": "Oregon", "category": "No Gestational Limit", "statusDetail": "No gestational duration limit in statute", "effectiveDate": "08/15/2017", "sourceLabel": "Or. Rev. Stat. § 453.240", "sourceUrl": "https://www.oregonlegislature.gov/bills_laws/ors/ors435.html" },
+      { "state": "Pennsylvania", "category": "Gestational Limit", "statusDetail": "Prohibited at 24 weeks", "effectiveDate": "11/17/1989", "sourceLabel": "18 Pa. Cons. Stat. § 3211", "sourceUrl": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=18&div=0&chapter=32&section=11&subsctn=0" },
+      { "state": "Rhode Island", "category": "Gestational Limit", "statusDetail": "Permitted prior to fetal viability", "effectiveDate": "06/19/2019", "sourceLabel": "R.I. Gen. Laws § 23-4.13-2", "sourceUrl": "https://webserver.rilegislature.gov/Statutes/TITLE23/23-4.13/23-4.13-2.htm" },
+      { "state": "South Carolina", "category": "Gestational Limit", "statusDetail": "Prohibited after detectable cardiac activity (~6 weeks)", "effectiveDate": "08/23/2023", "sourceLabel": "S.C. Code Ann. § 44-41-630", "sourceUrl": "https://www.scstatehouse.gov/code/t44c041" },
+      { "state": "South Dakota", "category": "Total Ban", "statusDetail": "Total ban enforced; exception only to preserve pregnant person's life", "effectiveDate": "06/24/2022", "sourceLabel": "S.D. Codified Laws § 22-17-5.1", "sourceUrl": "https://sdlegislature.gov/Statutes/22-17-5.1" },
+      { "state": "Tennessee", "category": "Total Ban", "statusDetail": "Total ban enforced; narrow life/serious bodily function exception", "effectiveDate": "08/25/2022", "sourceLabel": "Tenn. Code Ann. § 39-15-213", "sourceUrl": "https://law.justia.com/codes/tennessee/title-39/chapter-15/part-2/section-39-15-213/" },
+      { "state": "Texas", "category": "Total Ban", "statusDetail": "Total ban enforced; narrow life-saving exception", "effectiveDate": "08/25/2022", "sourceLabel": "Tex. Health & Safety Code § 170A.002", "sourceUrl": "https://statutes.capitol.texas.gov/?tab=1&code=HS&chapter=HS.170A&artSec=170A.002" },
+      { "state": "Utah", "category": "Gestational Limit", "statusDetail": "Prohibited at 18 weeks (total trigger ban enjoined by state court)", "effectiveDate": "05/03/2023", "sourceLabel": "Utah Code Ann. § 76-7-302", "sourceUrl": "https://le.utah.gov/xcode/Title76/Chapter7/76-7-S302.html" },
+      { "state": "Vermont", "category": "No Gestational Limit", "statusDetail": "No gestational duration limit; state constitutional protection", "effectiveDate": "12/14/2022", "sourceLabel": "Vt. Const. ch. I, art. 22", "sourceUrl": "https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont" },
+      { "state": "Virginia", "category": "Gestational Limit", "statusDetail": "Prohibited in third trimester (approx. 26-27 weeks)", "effectiveDate": "07/01/2020", "sourceLabel": "Va. Code Ann. § 18.2-74", "sourceUrl": "https://law.lis.virginia.gov/vacode/title18.2/chapter4/section18.2-74/?os=___&ref=app" },
+      { "state": "Washington", "category": "Gestational Limit", "statusDetail": "Permitted prior to fetal viability", "effectiveDate": "12/05/1991", "sourceLabel": "Wash. Rev. Code § 9.02.110", "sourceUrl": "https://app.leg.wa.gov/rcw/default.aspx?cite=9.02.110" },
+      { "state": "West Virginia", "category": "Total Ban", "statusDetail": "Total ban enforced; narrow medical and early rape/incest exceptions", "effectiveDate": "09/16/2022", "sourceLabel": "W. Va. Code § 16-2R-3", "sourceUrl": "https://code.wvlegislature.gov/16-2R-3/" },
+      { "state": "Wisconsin", "category": "Gestational Limit", "statusDetail": "Prohibited at 22 weeks LMP", "effectiveDate": "07/05/2015", "sourceLabel": "Wis. Stat. § 253.107", "sourceUrl": "https://docs.legis.wisconsin.gov/statutes/statutes/253/107/5/a/2" },
+      { "state": "Wyoming", "category": "Gestational Limit", "statusDetail": "HB 126 heartbeat ban blocked (04/24/2026); pre-Dobbs post-viability fallback active", "effectiveDate": "04/24/2026", "sourceLabel": "Wyo. HB 126 / District Ct. Order", "sourceUrl": "https://wyoleg.gov/Legislation/2026/HB0126" }
+      ]
+  }
+}
+    
+

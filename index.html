@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Women’s Rights Policy Tracker: U.S. and International</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="masthead-top">
+        <span class="eyebrow">Primary-Source Legislative &amp; Judicial Record</span>
+        <span class="verified-pill">
+          <span class="verified-dot"></span>
+          Last Verified: <strong id="global-verified-date">Loading...</strong>
+        </span>
+      </div>
+      <h1 id="site-title">Women’s Rights Policy Tracker: U.S. and International</h1>
+      <p class="subtitle" id="site-subtitle"></p>
+
+      <nav class="tabs" role="tablist" aria-label="Policy Scope">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="domestic">
+          Domestic (U.S.)
+          <span class="cadence-badge" id="domestic-cadence">Updated weekly</span>
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="international">
+          International (CEDAW &amp; Global)
+          <span class="cadence-badge">Monthly cadence · Launching Month 5</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="load-error" class="error-banner" style="display: none;"></div>
+
+    <!-- DOMESTIC TAB -->
+    <section id="panel-domestic" class="tab-panel active" role="tabpanel">
+      
+      <!-- Weekly State of Play -->
+      <div class="section-header">
+        <h2 class="section-title">Weekly State of Play</h2>
+        <span class="section-meta" id="state-of-play-date"></span>
+      </div>
+      <div class="state-of-play-card">
+        <p class="state-of-play-text" id="state-of-play-text"></p>
+        <div class="stat-strip">
+          <div class="stat-item">
+            <span class="stat-number" id="count-bans">-</span>
+            <span class="stat-label">States banning abortion</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="count-limits">-</span>
+            <span class="stat-label">States with gestational limits</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="count-none">-</span>
+            <span class="stat-label">States + D.C. with no gestational limit</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dated Policy Entries -->
+      <div class="section-header">
+        <h2 class="section-title">Dated Policy &amp; Judicial Entries</h2>
+        <span class="section-meta" id="entries-count"></span>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter entries by status">
+        <span class="filter-label">Filter by status:</span>
+        <button class="filter-btn active" data-status="ALL">All</button>
+        <button class="filter-btn" data-status="Proposed">Proposed</button>
+        <button class="filter-btn" data-status="Enacted">Enacted</button>
+        <button class="filter-btn" data-status="In effect">In effect</button>
+        <button class="filter-btn" data-status="Blocked">Blocked</button>
+        <button class="filter-btn" data-status="Repealed">Repealed</button>
+      </div>
+
+      <div id="entries-container" class="entries-list"></div>
+
+      <!-- 50-State + D.C. Statutory Table -->
+      <div class="section-header">
+        <h2 class="section-title">50-State &amp; D.C. Statutory Baseline</h2>
+        <span class="section-meta">Cross-referenced against KFF &amp; Guttmacher primary statutes</span>
+      </div>
+
+      <div class="table-controls">
+        <input type="text" id="state-search" class="search-input" placeholder="Search state or statute..." aria-label="Search state or statute" />
+        <select id="state-category-filter" class="select-input" aria-label="Filter by legal category">
+          <option value="ALL">All Categories (51 Jurisdictions)</option>
+          <option value="Total Ban">Total Ban (13)</option>
+          <option value="Gestational Limit">Gestational Limit (28)</option>
+          <option value="No Gestational Limit">No Gestational Limit (9 + D.C.)</option>
+        </select>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 18%;">Jurisdiction</th>
+              <th style="width: 20%;">Category</th>
+              <th style="width: 34%;">Current Legal Status</th>
+              <th style="width: 13%;">Effective Date</th>
+              <th style="width: 15%;">Primary Source</th>
+            </tr>
+          </thead>
+          <tbody id="states-table-body"></tbody>
+        </table>
+      </div>
+
+      <!-- Chronological Entry & Source Log -->
+      <div class="section-header">
+        <h2 class="section-title">Verification &amp; Source Log</h2>
+        <span class="section-meta">Chronological record of entries and primary documents</span>
+      </div>
+      <div class="log-box">
+        <ul id="archive-log-list" class="log-list"></ul>
+      </div>
+
+    </section>
+
+    <!-- INTERNATIONAL TAB -->
+    <section id="panel-international" class="tab-panel" role="tabpanel">
+      <div class="section-header">
+        <h2 class="section-title">International Legal Tracker (CEDAW &amp; National Laws)</h2>
+        <span class="section-meta">Cadence: Updated monthly</span>
+      </div>
+      <div class="intl-card">
+        <span class="status-badge status-proposed" style="margin-bottom: 12px; display: inline-block;">Scheduled Rollout · Phase 2</span>
+        <h3 style="font-family: var(--font-serif); font-size: 22px; margin: 8px 0 12px 0;">Launching After Four Months of Domestic Entries</h3>
+        <p style="margin: 0 0 16px 0; max-width: 760px;">
+          To ensure sustained editorial rigor, this tracker launches with the U.S. domestic record alone. Once four months of weekly domestic entries are archived, this tab will open with a monthly cadence tracking UN treaties, Security Council resolutions, and national political-representation statutes.
+        </p>
+
+        <div class="intl-grid">
+          <div class="intl-box">
+            <h4>1. States Parties (189)</h4>
+            <p>Countries that have ratified or acceded to the UN Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW), binding them under international law.</p>
+          </div>
+          <div class="intl-box">
+            <h4>2. Signed, Not Ratified</h4>
+            <p>Countries—including the United States—that signed CEDAW without Senate/parliamentary ratification, obligating them not to defeat the treaty's object and purpose.</p>
+          </div>
+          <div class="intl-box">
+            <h4>3. Neither Signed Nor Ratified</h4>
+            <p>UN member states that have taken no formal treaty action on CEDAW, tracked directly against the UN Treaty Collection depository records.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let trackerData = null;
+    let activeStatusFilter = 'ALL';
+
+    function statusToClass(status) {
+      return 'status-' + status.toLowerCase().replace(/\s+/g, '-');
+    }
+
+    function categoryToClass(cat) {
+      if (cat === 'Total Ban') return 'cat-ban';
+      if (cat === 'Gestational Limit') return 'cat-limit';
+      return 'cat-none';
+    }
+
+    function renderEntries() {
+      const container = document.getElementById('entries-container');
+      const entries = trackerData.domestic.entries.filter(entry =>
+        activeStatusFilter === 'ALL' ? true : entry.status === activeStatusFilter
+      );
+
+      document.getElementById('entries-count').textContent =
+        `Showing ${entries.length} of ${trackerData.domestic.entries.length} entries`;
+
+      if (entries.length === 0) {
+        container.innerHTML = `<div class="entry-card"><p style="margin:0; color: var(--text-muted);">No entries currently carry the status "${activeStatusFilter}".</p></div>`;
+        return;
+      }
+
+      container.innerHTML = entries.map(entry => {
+        const affectsItems = entry.whoItAffects
+          .map(item => `<li><strong>${item.group}:</strong> ${item.detail}</li>`)
+          .join('');
+        const sourceLinks = entry.sources
+          .map(src => `<a class="source-tag" href="${src.url}" target="_blank" rel="noopener noreferrer">${src.label} ↗</a>`)
+          .join('');
+
+        return `
+          <article class="entry-card">
+            <div class="entry-meta-row">
+              <div class="entry-date-group">
+                <span class="entry-date">${entry.date}</span>
+                <span>·</span>
+                <span class="entry-jurisdiction">${entry.jurisdiction}</span>
+              </div>
+              <span class="status-badge ${statusToClass(entry.status)}">${entry.status}</span>
+            </div>
+            <h3 class="entry-headline">${entry.headline}</h3>
+            <div class="entry-grid">
+              <div class="field-block">
+                <span class="field-label">What Changed</span>
+                <p class="field-text">${entry.whatChanged}</p>
+              </div>
+              <div class="field-block">
+                <span class="field-label">What It Does</span>
+                <p class="field-text">${entry.whatItDoes}</p>
+              </div>
+              <div class="field-block">
+                <span class="field-label">Who It Affects</span>
+                <p class="field-text">${entry.whoItAffectsIntro}</p>
+                <ul class="affects-list">${affectsItems}</ul>
+              </div>
+            </div>
+            <div class="entry-footer">
+              <div class="source-links">
+                <span class="field-label" style="margin:0;">Primary Source:</span>
+                ${sourceLinks}
+              </div>
+              <span class="verified-stamp">Last verified: ${entry.lastVerified}</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderStatesTable() {
+      const searchVal = document.getElementById('state-search').value.toLowerCase().trim();
+      const catVal = document.getElementById('state-category-filter').value;
+      const tbody = document.getElementById('states-table-body');
+
+      const filtered = trackerData.domestic.states.filter(row => {
+        const matchesCat = catVal === 'ALL' || row.category === catVal;
+        const matchesSearch =
+          row.state.toLowerCase().includes(searchVal) ||
+          row.statusDetail.toLowerCase().includes(searchVal) ||
+          row.sourceLabel.toLowerCase().includes(searchVal);
+        return matchesCat && matchesSearch;
+      });
+
+      tbody.innerHTML = filtered.map(row => `
+        <tr>
+          <td><strong>${row.state}</strong></td>
+          <td><span class="cat-pill ${categoryToClass(row.category)}">${row.category}</span></td>
+          <td>${row.statusDetail}</td>
+          <td style="font-family: var(--font-mono); font-size: 12.5px;">${row.effectiveDate}</td>
+          <td><a class="source-tag" href="${row.sourceUrl}" target="_blank" rel="noopener noreferrer">${row.sourceLabel}</a></td>
+        </tr>
+      `).join('');
+    }
+
+    function renderLog() {
+      const logList = document.getElementById('archive-log-list');
+      logList.innerHTML = trackerData.domestic.entries.map(entry => {
+        const sourceNames = entry.sources.map(s => s.label).join('; ');
+        return `
+          <li>
+            <strong>[${entry.date}]</strong>
+            <span>${entry.jurisdiction} — ${entry.headline}</span>
+            <span style="color: var(--text-muted);">(${entry.status} · Source: ${sourceNames} · Verified: ${entry.lastVerified})</span>
+          </li>
+        `;
+      }).join('');
+    }
+
+    async function initTracker() {
+      try {
+        const response = await fetch('data.json');
+        if (!response.ok) {
+          throw new Error('Could not load data.json');
+        }
+        trackerData = await response.json();
+
+        document.getElementById('site-title').textContent = trackerData.siteTitle;
+        document.getElementById('site-subtitle').textContent = trackerData.siteSubtitle;
+        document.getElementById('global-verified-date').textContent = trackerData.globalLastVerified;
+        document.getElementById('domestic-cadence').textContent = trackerData.domestic.cadence;
+        document.getElementById('state-of-play-date').textContent = `Rewritten weekly · Current as of ${trackerData.domestic.stateOfPlayDate}`;
+        document.getElementById('state-of-play-text').textContent = trackerData.domestic.stateOfPlay;
+        document.getElementById('count-bans').textContent = trackerData.domestic.summaryCounts.totalBans;
+        document.getElementById('count-limits').textContent = trackerData.domestic.summaryCounts.gestationalLimits;
+        document.getElementById('count-none').textContent = trackerData.domestic.summaryCounts.noGestationalLimit;
+
+        renderEntries();
+        renderStatesTable();
+        renderLog();
+      } catch (err) {
+        const banner = document.getElementById('load-error');
+        banner.style.display = 'block';
+        banner.innerHTML = `<strong>Unable to read data.json:</strong> Make sure you open this page using VS Code's <strong>Live Server</strong> extension (right-click <code>index.html</code> → <em>Open with Live Server</em>), rather than double-clicking the HTML file directly from your desktop.`;
+      }
+    }
+
+    // Tab switching
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        document.getElementById('panel-' + btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    // Status filters
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeStatusFilter = btn.dataset.status;
+        renderEntries();
+      });
+    });
+
+    // State search and filter
+    document.getElementById('state-search').addEventListener('input', renderStatesTable);
+    document.getElementById('state-category-filter').addEventListener('change', renderStatesTable);
+
+    initTracker();
+  </script>
+</body>
+</html>
